@@ -1,0 +1,109 @@
+
+/* HEAD SERVICE */
+.head-bulk {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 0 40px 40px;
+    /* background: linear-gradient(to right, #613EC0, #1133AF); */
+    background: #dddddd;
+}
+.head-bulk .head-bulk-under{
+    /* margin: 0 auto; */
+    padding: 3% 5%;
+    text-align: center;
+}
+.head-bulk .head-bulk-under h2{
+    color: #613EC0;
+    font-family: 'Courier New', Courier, monospace;
+}
+.head-bulk .head-bulk-under h4{
+    padding-top: 15px;
+    color: black;
+    line-height: 1.5;
+}
+
+
+
+
+/* SMS EN MASSE OR SMS BULK [INDEX] */
+
+.container-sms-bulk .row .text-sms-bulk{
+    font-family: "Montserrat", sans-serif!important;
+    text-align: justify;
+    line-height: 2.5;
+    color: black;
+    /* background-color:red; */
+}
+
+
+/* Compaign SMS */
+.avantages-sms-compaign {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start; /* Alignement vertical en haut */
+}
+.avantages-sms-compaign .compaign-business{
+    width: 100%;
+    /* height: 200px;  */
+    padding : 5% 0 0 0;
+    /* background: linear-gradient(to right, #613EC0, #FFE400, #48CF15); */
+    background: linear-gradient(to right, #613EC0, #48CF15);
+    box-shadow: 0 0 30px #dddddd;
+    border-radius: 7px;
+}
+.avantages-sms-compaign .compaign-business .compaign-business-text p{
+    color: white;
+}
+@media (max-width:920px){
+    .avantages-sms-compaign .compaign-business .compaign-business-text p{
+        font-size: 15px;
+        color: white;
+        line-height: 1.5;
+       
+    }
+}
+
+.avantages-sms-compaign .compaign-business .feature div .feature-descr{
+    color: white;
+}
+.avantages-sms-compaign .compaign-business .feature div .header-icon{
+    border-radius: 15%;
+}
+.avantages-sms-compaign .sms-compaign {
+    width: calc(30.33333% - var(--gap, 0px));
+    max-width: calc(30.33333% - var(--gap, 0px) + (var(--gap, 0px) / 3));
+    flex: 1 1 auto;
+    margin: 50px 1px;
+}
+.avantages-sms-compaign .sms-compaign .icon-sms-compaign img{
+    display: block;
+    /* max-width: 100%;  Pour que l'image ne dépasse pas la largeur du conteneur */
+    max-width: 30%; /* Pour que l'image ne dépasse pas la largeur du conteneur */
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    text-align: center;
+    filter: drop-shadow(5px 6px 6px gray);
+    border-radius: 25%;
+
+}
+@media (max-width:920px){
+    .avantages-sms-compaign .sms-compaign .icon-sms-compaign img{
+        width: auto;
+    }
+}
+.avantages-sms-compaign .sms-compaign h6{
+    /* margin-top: 20px!important; */
+    color: #613EC0;
+    font-size: 20px!important;
+    text-align: center;
+}
+.avantages-sms-compaign .sms-compaign .text-sms-compaign{
+    padding : 5px;
+    color: black;
+    text-align: justify;
+    line-height: 1.5;
+}

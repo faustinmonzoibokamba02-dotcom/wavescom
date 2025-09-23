@@ -1,0 +1,17 @@
+// Import Bootstrap SCSS
+@import "~bootstrap/scss/bootstrap";
+
+// Ajoutez vos styles personnalisés ici
+body {
+    font-family: 'Nunito', sans-serif;
+}
+
+// Exemples de styles personnalisés
+.container {
+    padding: 20px;
+}
+
+.btn-custom {
+    background-color: #4CAF50;
+    color: white;
+}

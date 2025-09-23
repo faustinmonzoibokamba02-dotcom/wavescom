@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://127.0.0.1:8000/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Wavescom</title>
+
+        <link rel="icon" type="image/png" href="./Wavescom_files/LOGO-01.jpg">
+
+        <!-- Fonts -->
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+
+        <!-- Styles -->
+        <style>
+            /*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */
+            html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}a{background-color:transparent}[hidden]{display:none}html{font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;line-height:1.5}*,:after,:before{box-sizing:border-box;border:0 solid #e2e8f0}a{color:inherit;text-decoration:inherit}svg,video{display:block;vertical-align:middle}video{max-width:100%;height:auto}.bg-white{--bg-opacity:1;background-color:#fff;background-color:rgba(255,255,255,var(--bg-opacity))}.bg-gray-100{--bg-opacity:1;background-color:#f7fafc;background-color:rgba(247,250,252,var(--bg-opacity))}.border-gray-200{--border-opacity:1;border-color:#edf2f7;border-color:rgba(237,242,247,var(--border-opacity))}.border-t{border-top-width:1px}.flex{display:flex}.grid{display:grid}.hidden{display:none}.items-center{align-items:center}.justify-center{justify-content:center}.font-semibold{font-weight:600}.h-5{height:1.25rem}.h-8{height:2rem}.h-16{height:4rem}.text-sm{font-size:.875rem}.text-lg{font-size:1.125rem}.leading-7{line-height:1.75rem}.mx-auto{margin-left:auto;margin-right:auto}.ml-1{margin-left:.25rem}.mt-2{margin-top:.5rem}.mr-2{margin-right:.5rem}.ml-2{margin-left:.5rem}.mt-4{margin-top:1rem}.ml-4{margin-left:1rem}.mt-8{margin-top:2rem}.ml-12{margin-left:3rem}.-mt-px{margin-top:-1px}.max-w-6xl{max-width:72rem}.min-h-screen{min-height:100vh}.overflow-hidden{overflow:hidden}.p-6{padding:1.5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.pt-8{padding-top:2rem}.fixed{position:fixed}.relative{position:relative}.top-0{top:0}.right-0{right:0}.shadow{box-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px 0 rgba(0,0,0,.06)}.text-center{text-align:center}.text-gray-200{--text-opacity:1;color:#edf2f7;color:rgba(237,242,247,var(--text-opacity))}.text-gray-300{--text-opacity:1;color:#e2e8f0;color:rgba(226,232,240,var(--text-opacity))}.text-gray-400{--text-opacity:1;color:#cbd5e0;color:rgba(203,213,224,var(--text-opacity))}.text-gray-500{--text-opacity:1;color:#a0aec0;color:rgba(160,174,192,var(--text-opacity))}.text-gray-600{--text-opacity:1;color:#718096;color:rgba(113,128,150,var(--text-opacity))}.text-gray-700{--text-opacity:1;color:#4a5568;color:rgba(74,85,104,var(--text-opacity))}.text-gray-900{--text-opacity:1;color:#1a202c;color:rgba(26,32,44,var(--text-opacity))}.underline{text-decoration:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.w-5{width:1.25rem}.w-8{width:2rem}.w-auto{width:auto}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}@media (min-width:640px){.sm\:rounded-lg{border-radius:.5rem}.sm\:block{display:block}.sm\:items-center{align-items:center}.sm\:justify-start{justify-content:flex-start}.sm\:justify-between{justify-content:space-between}.sm\:h-20{height:5rem}.sm\:ml-0{margin-left:0}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:pt-0{padding-top:0}.sm\:text-left{text-align:left}.sm\:text-right{text-align:right}}@media (min-width:768px){.md\:border-t-0{border-top-width:0}.md\:border-l{border-left-width:1px}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:1024px){.lg\:px-8{padding-left:2rem;padding-right:2rem}}@media (prefers-color-scheme:dark){.dark\:bg-gray-800{--bg-opacity:1;background-color:#2d3748;background-color:rgba(45,55,72,var(--bg-opacity))}.dark\:bg-gray-900{--bg-opacity:1;background-color:#1a202c;background-color:rgba(26,32,44,var(--bg-opacity))}.dark\:border-gray-700{--border-opacity:1;border-color:#4a5568;border-color:rgba(74,85,104,var(--border-opacity))}.dark\:text-white{--text-opacity:1;color:#fff;color:rgba(255,255,255,var(--text-opacity))}.dark\:text-gray-400{--text-opacity:1;color:#cbd5e0;color:rgba(203,213,224,var(--text-opacity))}.dark\:text-gray-500{--tw-text-opacity:1;color:#6b7280;color:rgba(107,114,128,var(--tw-text-opacity))}}
+        </style>
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com/">
+        <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Rubik:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+        <!-- Icon Font Stylesheet -->
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css" rel="stylesheet">
+
+
+        <!-- Libraries Stylesheet -->
+        <link href="./Wavescom_files/owl.carousel.min.css" rel="stylesheet">
+        <link href="./Wavescom_files/animate.min.css" rel="stylesheet">
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="./Wavescom_files/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="./Wavescom_files/style.css" rel="stylesheet">
+
+        <!-- wavescom Stylesheet -->
+        <link href="./Wavescom_files/header.css" rel="stylesheet">
+        <link href="./Wavescom_files/welcome.css" rel="stylesheet">
+        <link href="./Wavescom_files/about.css" rel="stylesheet">
+        <link href="./Wavescom_files/footer.css" rel="stylesheet">
+        <style>
+            body {
+                font-family: 'Nunito', sans-serif;
+            }
+        </style>
+    </head>
+    
+    <body class="" id="body" data-new-gr-c-s-check-loaded="14.1062.0" data-gr-ext-installed="">
+        <!-- Navbar & Carousel Start -->
+    <div class="container-header container-fluid position-fixed p-0" id="container-header">
+        <nav class="navbar navbar-expand-lg navbar-dark px-5 py-3 py-lg-0 sticky-top shadow-sm">
+            <a href="http://127.0.0.1:8000/" class="navbar-brand p-0">
+                <h1 class="m-0"><img src="./Wavescom_files/LOGO-01.jpg"></h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="fa fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto py-0">
+                    <a href="http://127.0.0.1:8000/" class="nav-item nav-link active">Accueil</a>          
+                    <a href="http://127.0.0.1:8000/services" class="nav-item nav-link">Produits/services</a>
+                    
+                    <div class="nav-item dropdown">
+                        <a href="http://127.0.0.1:8000/#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Solutions</a>
+                        <div class="dropdown-menu m-0">
+                            <a href="http://127.0.0.1:8000/solutions/bulk-sms" class="dropdown-item">SMS en masse (bulk SMS)</a>
+                            <a href="http://127.0.0.1:8000/solutions/revendeurs-sms" class="dropdown-item">Revendeur SMS</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="http://127.0.0.1:8000/#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Developpeurs</a>
+                        <div class="dropdown-menu m-0">
+                            <a href="http://127.0.0.1:8000/developpeurs/api-sms" class="dropdown-item">API SMS</a>
+                            
+                            <a href="http://127.0.0.1:8000/developpeurs/securite" class="dropdown-item">Securité</a>
+                            
+                        </div>
+                    </div>
+                    <a href="http://127.0.0.1:8000/contacts" class="nav-item nav-link">Contact</a>
+
+                                    </div>
+            </div>
+        </nav>   
+     
+        
+    </div>
+    <!-- End Navbar & Carousel  -->        
+        <main class="main-container" style="/*margin-top: 98px!important;*/">
+
+            <div class="notice-container">
+
+                <h3 style="color:blank">Communiquez avec tous vos clients en utilisant les <span class="text-danger">SMS</span>, 
+                    le moyen de communication mobile le plus rapide et le plus fiable dans le monde
+                </h3> 
+                <!--Notice-->
+                <div class="notice">
+                    <div class="notice-first">
+                        <p>
+                            SMS Aggregation (SMS-Hub)
+                        </p>
+                    </div>
+                    <div class="notice-first">
+                        <p>
+                            SMS délivrés en international et en national
+                        </p>
+                    </div>
+                    <div class="notice-first">
+                        <p>
+                            Une Clientèle (Corporate)
+                        </p>
+                    </div>
+                </div>
+                <!--End Notice-->
+            </div>
+            <!--End notice-container-->
+
+            <!--sms-container-->
+            <div class="sms-container"> 
+                <!--sms-marketing-->
+                <div class="type-sms">
+                    <div class="sms-icon">
+                        
+                        <img src="./Wavescom_files/icon-sms-marketing.png" alt="">
+                    </div>
+                    <div class="sms-content">
+                        <h4>SMS Marketing</h4>
+                        <p>Un moyen efficace de fidéliser les clients en restant en contact avec eux de manière personnalisée.
+                             En envoyant des offres spéciales, des remises ou des informations pertinentes
+                        </p>
+                    </div>
+                </div>
+                <!--End sms-marketing-->
+
+                <!--sms-notification-->
+                <div class="type-sms">
+                    <div class="sms-icon">
+                        
+                        <img src="./Wavescom_files/icon-sms-notification.jpg" alt="sms notification">
+                    </div>
+                    <div class="sms-content">
+                        <h4>SMS de Notification</h4>
+                        <p> Utilisez les SMS de notification pour envoyer des alertes, des rappels, des confirmations de rendez-vous, 
+                            des mises à jour de statut de commande ou d'autres informations importantes aux clients
+                        </p>
+                    </div>
+                </div>
+                <!--End sms-notification-->
+
+                <!--sms-promotionnels-->
+                <div class="type-sms">
+                    <div class="sms-icon">
+                        
+                        <img src="./Wavescom_files/icon-sms-authentification.jpg" alt="sms notification">
+                    </div>
+                    <div class="sms-content">
+                        <h4>SMS d'Authentification</h4>
+                        <p>
+                            Utilisez SMS pour l'envoi de codes d'authentification ou de liens de vérification pour sécuriser l'accès aux comptes en ligne,
+                             aux applications ou aux services, renforçant ainsi la sécurité des utilisateurs.
+                        </p>
+                    </div>
+                </div>
+                <!--End sms-promotionnels-->
+            </div>
+            <!--End sms-container-->
+            
+    <!-- About Start -->
+    <div class="about-container container-fluid py-5 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+        <div class="container py-2">
+            <div class="row g-5">
+                <div class="row-about col-lg-7">
+                    <div class="text-title section-title position-relative pb-3 mb-2">
+                        <h5 class="fw-bold text-title text-uppercase">QUI SOMMES-NOUS ?</h5>
+                        <h4 class="mb-0">Des agents professionnels détenant plus de 10 ans d'expérience dans l'industrie de Télécommunication</h4>
+                    </div>
+                    <p class="text-about mb-4">
+                        <strong>WAVESCOM </strong> est une société de droit congolais créée pour apporter des solutions technologiques dans le domaine de la communication. 
+                        Elle s’est spécialisée dans la fourniture et la vente des SMS ( <span class="text-danger">Bulk SMS, SMS Alert et SMS Flash</span>) en RDC tout comme à l’étranger.
+                    </p>
+               
+                    <a href="http://127.0.0.1:8000/contacts" class="btn btn-primary py-1 px-5 mt-3 wow  animated" style="visibility: visible;">Contactez-nous</a>
+
+                </div>
+                <div class=" container-img col-lg-5" style="min-height: 250px;">
+                    <div class=" container-img-under position-relative h-100">
+                        <img class="position-absolute w-100 h-100  wow  animated" src="./Wavescom_files/visuel02.jpg" style="object-fit: cover; visibility: visible;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->            
+    <!-- Features Start -->
+    <div class="container-fluid py-5 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+        <div class="container py-2">
+            <div class="section-title text-center position-relative pb-3 mb-2 mx-auto" style="max-width: 600px;">
+                <h5 class="fw-bold text-title text-uppercase">POURQUOI LES ENTREPRISES AIMENT WAVESCOM</h5>
+                
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div class="row g-5">
+                        <div class="col-12 wow zoomIn" style="visibility: visible; animation-name: zoomIn;">
+                            <div class="bg-primary rounded d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="fa fa-envelope text-white"></i>
+                            </div>
+                            <h4>Destination</h4>
+                            <p class="mb-0">Wavescom offre une livraison rapide et fiable des sms, tant au niveau
+                                 national qu'international. Restez connecté avec vos clients à travers le monde grâce à notre solution
+                                  de messagerie SMS efficace et sécurisée.
+                            </p>
+                        </div>
+                        <div class="col-12 wow zoomIn" style="visibility: visible; animation-name: zoomIn;">
+                            <div class="bg-primary rounded d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="fa fa-laptop text-white"></i>
+                            </div>
+                            <h4>Support Informatique</h4>
+                            <p class="mb-0">plateforme gratuite mise à votre disposition
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4  wow zoomIn" style="min-height: 350px; visibility: visible; animation-name: zoomIn;">
+                    <div class="position-relative h-100">
+                        <img class="position-absolute w-100 h-70 rounded wow  animated" src="./Wavescom_files/visuel01.jpg" style="object-fit: cover; visibility: visible;">
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="row g-5">
+                        <div class="col-12 wow zoomIn" style="visibility: visible; animation-name: zoomIn;">
+                            <div class="bg-primary rounded d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="fa fa-users-cog text-white"></i>
+                            </div>
+                            <h4>Plateforme de messagerie</h4>
+                            <p class="mb-0">Gerez votre entreprise en un rien de temps.
+                                Sur notre plateforme, vous pouvez gérer les clients, les tarifs, 
+                                les recharges, la facturation et tous les aspects essentiels de votre entreprise de SMS.
+                            </p>
+                        </div>
+                        <div class="col-12 wow zoomIn" style="visibility: visible; animation-name: zoomIn;">
+                            <div class="bg-primary rounded d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="bi bi-headset text-white"></i>
+                            </div>
+                            <h4>24/7 Support</h4>
+                            <p class="mb-0">Un service de support 24h/24
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Features Start -->
+
+
+    <!-- subject Start -->
+    <div class="container-fluid py-3 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+        <div class="container py-5">
+      
+            <div class="row g-0">
+                <div class="col-lg-4 wow slideInUp" style="visibility: visible; animation-name: slideInUp;">
+                    <div class="bg-light rounded">
+                        <div class="border-bottom py-2 px-5 mb-1">
+                            <h4 class="text-title mb-1">NOTRE MISSION</h4>
+                            
+                        </div>
+                        <div class="p-5 pt-0">
+                            
+                            <div class="d-flex justify-content-between mb-3"><span>Rendre disponible
+                                l’information avec ou sans
+                                internet,</span><i class="fa fa-check text-primary pt-1"></i></div>
+                            <div class="d-flex justify-content-between mb-3"><span>Faciliter la
+                                communication entre une
+                                structure et ses clients.</span><i class="fa fa-check text-primary pt-1"></i></div>
+                            <div class="d-flex justify-content-between mb-3"><span>Satisfaire nos clients par
+                                la qualité de nos services</span><i class="fa fa-check text-primary pt-1"></i></div>
+                                                        
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow slideInUp" style="visibility: visible; animation-name: slideInUp;">
+                    <div class="bg-white rounded shadow position-relative" style="z-index: 1;">
+                        <div class="border-bottom py-2 px-5 mb-1">
+                            <h4 class="text-title mb-1">NOTRE VISION</h4>
+                            
+                        </div>
+                        <div class="p-5 pt-0">
+                            
+                            <div class="d-flex justify-content-between mb-3"><span>Accompagner nos
+                                partenaires en facilitant
+                                leur communication
+                                marketing par le sms afin de les rapprocher de leurs clients.
+                                </span></div>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow slideInUp" style="visibility: visible; animation-name: slideInUp;">
+                    <div class="bg-light rounded">
+                        <div class="border-bottom py-2 px-5 mb-1">
+                            <h4 class="text-title mb-1">NOS VALEURS</h4>
+                            
+                        </div>
+                        <div class="p-5 pt-0">
+                           
+                            <div class="d-flex justify-content-between mb-3"><span> <strong>Rapidité </strong> :
+                                rapidité dans l’exécution du travail
+                                </span><i class="fa fa-check text-primary pt-1"></i>
+                            </div>
+                            <div class="d-flex justify-content-between mb-3"><span> <strong>Intégrité</strong> :                               
+                                Nous respectons nos engagements
+                                </span><i class="fa fa-check text-primary pt-1"></i>
+                            </div>
+                            <div class="d-flex justify-content-between mb-3"><span> <strong>Responsabilité</strong> :
+                                Nous prenons à coeur le travail et
+                                protégeons les données privées
+                                (confidentialité d’information) de nos clients
+                                </span><i class="fa fa-check text-primary pt-1"></i>
+                            </div>
+                            <div class="d-flex justify-content-between mb-3"><span> <strong>Qualité de service</strong> :
+                                Nous offrons un service de qualité
+                                </span><i class="fa fa-check text-primary pt-1"></i>
+                            </div>
+
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- subject End -->
+
+    <!-- ADVANTAGES WAVESCOM Start -->
+    <div class="container-fluid  wow fadeInUp py-3" style="visibility: visible; animation-name: fadeInUp;">
+        <div class="container advantages ">
+            <div class="row g-5">
+                <div class="advantages-waves">
+                    <div class="section-title position-relative pb-3 mb-2">
+                        <h1 class="mb-2 text-warning">Les avantages de <strong>Waves</strong>com</h1>
+                        <h3 class="mb-0">
+                            Faites confiance à Wavescom pour rester connecté et faire passer votre message avec efficacité.
+                        </h3>
+                    </div>
+
+                    <div class="sms-compaign mb-4">
+                        <div class="icon-sms-compaign">
+                            
+                            <i class="bi bi-award"></i> <!-- Icône d'expertise -->
+                        </div>
+                        <h6>Expertise </h6>
+                        <p class="text-sms-compaign">
+                            Notre équipe est composée de professionnels expérimentés dans le domaine de la communication mobile.
+                        </p>
+                      
+                    </div>
+
+                    <div class="sms-compaign mb-4">
+                        <div class="icon-sms-compaign">
+                            
+                            <i class="bi bi-gear"></i> <!-- Icône de technologie -->
+                        </div>
+                        <h6>Technologie </h6>
+                        <p class="text-sms-compaign">
+                            Nous utilisons une plateforme de pointe pour garantir la fiabilité et la sécuritéde vos envois.
+                        </p>
+                      
+                    </div>
+
+                    <div class="sms-compaign mb-4">
+                        <div class="icon-sms-compaign">
+                            
+                            <i class="bi bi-sliders"></i> <!-- Icône de flexibilité -->
+                        </div>
+
+                        <h6>Flexilité</h6>
+                        <p class="text-sms-compaign">
+                            Nous adaptons nos solutions à vos besoins spécifiques et vous offrons un suivi personnalisé.
+                        </p>
+                    </div>
+                    <div class="sms-compaign mb-4">
+                        <div class="icon-sms-compaign">
+                            
+                            <i class="bi bi-cash-coin"></i> <!-- Icône de coût -->
+
+                        </div>
+
+                        <h6>Coût </h6>
+                        <p class="text-sms-compaign">
+                            Nos tarifs sont compétitifs et transparents.
+                        </p> 
+                    </div>
+                    
+                </div>
+            
+            </div>
+        </div>
+    </div>
+    <!-- End ADVANTAGES WAVESCOM -->
+
+    
+
+    <!-- Developpeurs Start -->
+    <div class="developpeurs-container container-fluid py-1 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+        <div class="container py-2">
+            <div class="row g-5">
+                <div class="under-container">
+                    <div class=" position-relative pb-3 mb-2">
+                        <h5 class=" dev-title fw-bold text-title">Votre plateforme de communication omnicanale est conçue pour être 
+                            utilisée aussi bien par les développeurs que par les utilisateurs métier.</h5>
+                    </div>
+                    
+                    <div class="dev-web  g-0 mb-3">
+                        <h3 class="mb-0 text-light">Interface web Performante </h3>
+                        <div class="" style="min-height: 250px;">
+                            <div class="position-relative h-100">
+                                <img class="position-relative w-100 rounded wow zoomIn" src="./Wavescom_files/plateforme.jpg" style="object-fit: cover; visibility: visible; animation-name: zoomIn;">
+                            </div>
+                        </div>
+                        
+                        <div class="text-dev-web col-sm-12 wow zoomIn" style="visibility: visible; animation-name: zoomIn;">
+                            <h6 class="mb-3">Une interface web efficace pour envoyer des SMS en toute simplicité.</h6>
+                            <h6 class="mb-3">Personnalisez vos messages SMS directement depuis notre interface web</h6>
+                            <h6 class="mb-3">Suivez en temps réel la livraison de vos SMS depuis notre interface web. </h6>
+                            <h6 class="mb-3">Automatisez l'envoi de SMS à travers notre interface web pour gagner du temps.</h6>
+                            <h6 class="mb-3">Protégez vos données et vos communications avec notre interface web sécurisée</h6>
+                        </div>
+                        
+                    </div>
+                    
+                    
+                    <div class="dev-web  g-0 mb-3">
+                        <h3 class="mb-0 text-light">API <strong>waves</strong>com </h3>
+                        <div class="" style="min-height: 250px;">
+                            <div class="position-relative h-100">
+                                <img class="position-relative w-100 rounded wow zoomIn" src="./Wavescom_files/api.jpg" style="object-fit: cover; visibility: visible; animation-name: zoomIn;">
+                            </div>
+                        </div>
+                        <div class="text-dev-web col-sm-12 wow zoomIn" style="visibility: visible; animation-name: zoomIn;">
+                            <h6 class="mb-3">Intégrez aisément une variété de modules et
+                                 canaux de communication dans vos flux 
+                                opérationnels en utilisant n'importe quel langage de programmation.
+                            </h6>
+                        </div>  
+                    </div>
+                    
+
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Developpeurs End -->
+
+    
+        <div class="inscrire">
+            <div class="container">
+            <h2 style="color:green; text-align:center;">Inscrivez-vous et une démo vous sera offerte.</h2>
+                <div style="text-align:center; color:blue">Nous vous offrions un compte gratuitement et essayez nos services à partir 
+                    de notre interface web ou API
+                    <a href="http://127.0.0.1:8000/contacts" class="btn btn-primary px-1 wow  animated animated" style="visibility: visible;">Contactez-nous</a>
+                </div>
+            </div>
+        </div>
+    
+
+
+        </main>
+
+        
+        <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-light mt-1 wow fadeInUp" style="visibility: visible; animation-name: fadeInUp;">
+        <div class="container">
+            <div class="row gx-5">
+                <div class="col-lg-4 col-md-6 footer-about">
+                    <div class="footer-icon d-flex flex-column align-items-center justify-content-center text-center h-75 bg-warning p-4">
+                        <a href="http://127.0.0.1:8000/contacts" class="navbar-brand">
+                            <h1 class="m-0"><img src="./Wavescom_files/LOGO-01.jpg"></h1>
+                        </a>
+                        <p class="mt-1 mb-2">WAVESCOM est une société de droit congolais créée pour 
+                            apporter des solutions technologiques dans le domaine de la communication. 
+                        </p>
+                        <form action="http://127.0.0.1:8000/">
+                            <div class="input-group">
+                                <input type="text" class="form-control border-white p-1" placeholder="Your Email">
+                                <button class="btn btn-dark">s'inscrire</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-6">
+                    <div class="row gx-5">
+                        <div class="col-lg-4 col-md-12 pt-5 mb-5">
+                            <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                                <h3 class="text-light mb-0">Contact</h3>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <i class="bi bi-geo-alt text-primary me-2"></i>
+                                <p class="mb-0">06 av.Adama, Q.Socimat Ngaliema-Kinshasa, RDC</p>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <i class="bi bi-envelope-open text-primary me-2"></i>
+                                <p class="mb-0">contact@wavescom.net</p>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <i class="bi bi-telephone text-primary me-2"></i>
+                                <p class="mb-0">+243 890000733</p>
+                            </div>
+                            <div class="d-flex mt-4">
+                                
+                                <a class="btn btn-primary btn-square me-2" href="http://127.0.0.1:8000/#"><i class="fab fa-facebook-f fw-normal"></i></a>
+                                <a class="btn btn-primary btn-square me-2" href="http://127.0.0.1:8000/#"><i class="fab fa-linkedin-in fw-normal"></i></a>
+                                
+                            </div>
+                        </div>
+                        
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid text-white" style="background: #061429;">
+        <div class="container text-center">
+            <div class="row justify-content-end">
+                <div class="col-lg-8 col-md-6">
+                    <div class="d-flex align-items-center justify-content-center" style="height: 75px;">
+                        <p class="mb-0">© 2017-2024 <a class="text-white border-bottom" href="http://127.0.0.1:8000/contacts"><strong>waves</strong>com</a> Tous Droits Reservés
+						
+                       
+                    </p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="http://127.0.0.1:8000/#container-header" class="btn btn-lg btn-primary btn-lg-square rounded back-to-top" style="display: inline;"><i class="bi bi-arrow-up"></i></a>
+
+
+<!--Template main JS file-->
+<!-- JavaScript Libraries -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./Wavescom_files/wow.min.js.download"></script>
+<script src="./Wavescom_files/easing.min.js.download"></script>
+<script src="./Wavescom_files/waypoints.min.js.download"></script>
+<script src="./Wavescom_files/counterup.min.js.download"></script>
+<script src="./Wavescom_files/owl.carousel.min.js.download"></script>
+
+<!-- Template Javascript -->
+<script src="./Wavescom_files/main.js.download"></script>
+    
+
+</body><grammarly-desktop-integration data-grammarly-shadow-root="true"><template shadowrootmode="open"><style>
+      div.grammarly-desktop-integration {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+        -moz-user-select: none;
+        -webkit-user-select: none;
+        -ms-user-select:none;
+        user-select:none;
+      }
+
+      div.grammarly-desktop-integration:before {
+        content: attr(data-content);
+      }
+    </style><div aria-label="grammarly-integration" role="group" tabindex="-1" class="grammarly-desktop-integration" data-content="{&quot;mode&quot;:&quot;full&quot;,&quot;isActive&quot;:true,&quot;isUserDisabled&quot;:false}"></div></template></grammarly-desktop-integration></html>

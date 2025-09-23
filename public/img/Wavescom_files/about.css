@@ -1,0 +1,23 @@
+
+.about-container{
+    /* background-color: rgb(213, 213, 173); */
+    /* margin: 4% 0; */
+    padding-top: 29px;
+    box-shadow: 0 0 30px #dddddd;
+    border-radius: 5px;
+    /* color: red; */
+}
+.about-container .container .row .row-about .text-title h4{
+    text-align: justify!important;
+}
+.about-container .container .row .row-about .text-about{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    color: black;
+    line-height: 2.5;
+}
+
+.about-container .container .row .container-img .container-img-under img{
+    border-radius: 35px 5px 15px 5px;
+    /* background-color: red; */
+}

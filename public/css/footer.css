@@ -1,0 +1,23 @@
+
+.bg-container-footer{
+    background: linear-gradient(to right, #613EC0, #1133AF);
+}
+.bg-footer{
+    /* background: #FFE400; */
+}
+
+.footer-icon a h1 img{
+
+    max-width: auto; /* Définit la largeur maximale de l'image à 100 pixels */
+    max-height: 80px; /* Définit la hauteur maximale de l'image à 100 pixels */
+    border-radius: 3px;
+
+}
+
+.btn-back-to-top {
+    background: linear-gradient(to right, #613EC0, #1133AF)!important;
+    border-color: #1133AF;
+    color: #FFE400;
+}.btn-back-to-top i{
+    font-size: 30px;
+}

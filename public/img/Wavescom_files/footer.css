@@ -1,0 +1,9 @@
+
+
+.footer-icon a h1 img{
+
+    max-width: auto; /* Définit la largeur maximale de l'image à 100 pixels */
+    max-height: 80px; /* Définit la hauteur maximale de l'image à 100 pixels */
+    border-radius: 3px;
+
+}

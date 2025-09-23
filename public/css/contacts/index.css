@@ -1,0 +1,23 @@
+
+.container-contact .text-title h6{
+    /* background-color: red!important; */
+    font-family: "Montserrat", sans-serif!important;
+    line-height: 2.5;
+
+}
+
+.container-contact-under .contact-under-item div .item-icon{
+    background: linear-gradient(to right, #613EC0, #1133AF)!important;
+}
+
+.container-contact form .row input{
+    border: 2px solid #ccc; 
+    border-radius: 5px; 
+    padding: 8px;
+
+}
+
+.container-contact form .row .btn-submit{
+    background: linear-gradient(to right, #613EC0, #1133AF)!important;
+    color: white!important;
+}
